@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plush Beauty Parlour — Professional Makeup Studio & Ladies Beauty Parlour, Kadri, Mangaluru</title>
+<meta name="description" content="Plush Beauty Parlour, Kadri Mangaluru — Hair care, skin & body care, nail care, bridal & party makeup, beauty courses. Book instantly on WhatsApp.">
+<link rel="icon" href="images/Plush_Logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0c0a0d;
+    --charcoal:#19151a;
+    --charcoal-2:#231d25;
+    --pink:#e3117f;
+    --pink-bright:#ff3d9a;
+    --gold:#c9a24a;
+    --gold-soft:#e4c77c;
+    --cream:#faf6f0;
+    --cream-dim:#f1e9de;
+    --ink:#2a2226;
+    --line: rgba(228,199,124,0.25);
+    --max: 1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Jost', sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:600;
+    line-height:1.05;
+    color:var(--ink);
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:'Jost',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.28em;
+    font-size:12px;
+    color:var(--pink);
+    font-weight:500;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{content:''; width:22px; height:1px; background:var(--gold);}
+  @media(prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- bulb border, signature motif ---------- */
+  .bulb-row{
+    display:flex; justify-content:center; gap:16px; padding:14px 0;
+  }
+  .bulb-row span{
+    width:8px; height:8px; border-radius:50%;
+    background: radial-gradient(circle at 35% 35%, #fff6da, var(--gold-soft) 55%, var(--gold) 100%);
+    box-shadow: 0 0 8px 2px rgba(228,199,124,0.55);
+  }
+  .bulb-frame{
+    position:relative;
+    border:1px solid var(--gold);
+    padding:10px;
+  }
+  .bulb-frame::before, .bulb-frame::after{
+    content:'';
+    position:absolute; left:0; right:0; height:0;
+    display:flex; justify-content:space-between;
+  }
+  .bulb-dots{
+    position:absolute; left:-4px; right:-4px; display:flex; justify-content:space-between; pointer-events:none;
+  }
+  .bulb-dots span{
+    width:7px; height:7px; border-radius:50%;
+    background: radial-gradient(circle at 35% 35%, #fff6da, var(--gold-soft) 55%, var(--gold) 100%);
+    box-shadow: 0 0 7px 2px rgba(228,199,124,0.6);
+  }
+  .bulb-dots.top{top:-4px;}
+  .bulb-dots.bottom{bottom:-4px;}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(12,10,13,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(228,199,124,0.18);
+    transition:background 0.3s;
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 28px; max-width:var(--max); margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:14px; flex-shrink:0;}
+  .brand img{width:64px; height:64px; border-radius:50%; object-fit:cover; border:2px solid var(--gold); flex-shrink:0;}
+  .brand-text{display:flex; flex-direction:column; line-height:1.2; flex-shrink:0; max-width:280px;}
+  .brand-text .name{font-family:'Cormorant Garamond',serif; font-size:32px; color:var(--cream); font-weight:600; letter-spacing:0.02em; white-space:nowrap;}
+  .brand-text .tag{font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--gold-soft); white-space:normal; overflow:visible;}
+  .nav{flex-wrap:wrap; row-gap:10px;}
+  nav.links{display:flex; gap:34px; align-items:center;}
+  nav.links a{
+    font-size:13px; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--cream); opacity:0.8; position:relative; padding-bottom:4px;
+  }
+  nav.links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--pink-bright);
+    transition:width 0.25s;
+  }
+  nav.links a:hover{opacity:1;}
+  nav.links a:hover::after{width:100%;}
+  .cta-wa{
+    display:inline-flex; align-items:center; gap:10px;
+    background:linear-gradient(120deg,var(--pink),var(--pink-bright));
+    color:#fff; padding:15px 28px; border-radius:2px;
+    font-size:14.5px; letter-spacing:0.05em; text-transform:uppercase;
+    box-shadow:0 6px 20px -6px rgba(227,17,127,0.7);
+    transition:transform 0.2s, box-shadow 0.2s;
+    border:none; cursor:pointer; font-family:'Jost',sans-serif; font-weight:500;
+  }
+  .cta-wa:hover{transform:translateY(-2px); box-shadow:0 10px 26px -6px rgba(227,17,127,0.85);}
+  .cta-wa svg{width:19px; height:19px;}
+  .burger{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:6px;}
+  .burger span{width:24px; height:1.5px; background:var(--cream);}
+  .mobile-panel{
+    display:none; position:fixed; top:70px; left:0; right:0; bottom:0; z-index:99;
+    background:rgba(12,10,13,0.98); padding:40px 28px; flex-direction:column; gap:26px;
+  }
+  .mobile-panel.open{display:flex;}
+  .mobile-panel a{font-family:'Cormorant Garamond',serif; font-size:28px; color:var(--cream);}
+
+  @media(max-width:900px){
+    nav.links{display:none;}
+    .cta-wa{display:none;}
+    .burger{display:flex;}
+    .brand-text .name{font-size:24px;}
+    .brand img{width:52px; height:52px;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative; min-height:100svh;
+    display:flex; align-items:center;
+    background:
+      linear-gradient(180deg, rgba(12,10,13,0.55) 0%, rgba(12,10,13,0.72) 55%, rgba(12,10,13,0.95) 100%),
+      url('images/1000475220.jpg') center 22% / cover no-repeat;
+  }
+  .hero-inner{max-width:var(--max); margin:0 auto; padding:140px 28px 50px; width:100%;}
+  .hero .eyebrow{color:var(--gold-soft);}
+  .hero .eyebrow::before{background:var(--pink-bright);}
+  .hero h1{
+    font-size:clamp(42px, 7vw, 78px);
+    color:var(--cream);
+    margin:18px 0 6px;
+    max-width:820px;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--pink-bright);
+    font-weight:500;
+  }
+  .hero p.lead{
+    color:rgba(250,246,240,0.82);
+    font-size:18px; max-width:480px; margin:18px 0 38px; line-height:1.6; font-weight:300;
+  }
+  .hero-ctas{display:flex; gap:18px; flex-wrap:wrap;}
+  .btn-primary{
+    display:inline-flex; align-items:center; gap:12px;
+    background:linear-gradient(120deg,var(--pink),var(--pink-bright));
+    color:#fff; padding:21px 40px; font-size:15.5px; letter-spacing:0.05em; text-transform:uppercase;
+    box-shadow:0 10px 30px -8px rgba(227,17,127,0.75);
+    border:none; cursor:pointer; font-family:'Jost',sans-serif; font-weight:500;
+    transition:transform 0.2s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);}
+  .btn-primary svg{width:20px;height:20px;}
+  .btn-secondary{
+    display:inline-flex; align-items:center; gap:10px;
+    border:1.5px solid var(--gold-soft); color:var(--cream);
+    padding:21px 36px; font-size:15.5px; letter-spacing:0.05em; text-transform:uppercase;
+    transition:background 0.2s, border-color 0.2s;
+  }
+  .btn-secondary:hover{background:rgba(228,199,124,0.1); border-color:var(--gold);}
+  .hero-stats{
+    display:flex; gap:44px; margin-top:40px; flex-wrap:wrap;
+  }
+  .hero-stats .stat .num{font-family:'Cormorant Garamond',serif; font-size:34px; color:var(--gold-soft); font-weight:600;}
+  .hero-stats .stat .lbl{font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(250,246,240,0.65); margin-top:2px;}
+
+  /* ---------- section shared ---------- */
+  section{padding:60px 0; scroll-margin-top:100px;}
+  .section-head{max-width:640px; margin-bottom:38px;}
+  .section-head h2{font-size:clamp(32px,4.2vw,48px); margin-top:14px;}
+  .section-head p{margin-top:16px; font-size:16px; color:#5a4e53; line-height:1.7; font-weight:300;}
+  .dark{background:var(--black); color:var(--cream);}
+  .dark h2, .dark h3, .dark h4{color:var(--cream);}
+  .dark .section-head p{color:rgba(250,246,240,0.68);}
+
+  /* ---------- services ---------- */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(5,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .service-card{
+    background-size:cover; background-position:center;
+    padding:38px 26px; min-height:320px;
+    display:flex; flex-direction:column; justify-content:flex-end; gap:14px;
+    position:relative; overflow:hidden;
+  }
+  .service-card::before{
+    content:''; position:absolute; inset:0; z-index:1;
+    background:linear-gradient(180deg, rgba(12,10,13,0.05) 0%, rgba(12,10,13,0.55) 55%, rgba(12,10,13,0.92) 100%);
+    transition:background 0.35s;
+  }
+  .service-card:hover::before{background:linear-gradient(180deg, rgba(227,17,127,0.15) 0%, rgba(12,10,13,0.7) 55%, rgba(12,10,13,0.94) 100%);}
+  .service-card > *{position:relative; z-index:2;}
+  .service-card .num{
+    position:absolute; top:26px; left:26px; z-index:2;
+    font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px; color:var(--gold-soft);
+  }
+  .service-card .icon{width:32px; height:32px; color:var(--gold-soft);}
+  .service-card h3{font-size:23px; color:var(--cream);}
+  .service-card p{font-size:13.5px; color:rgba(250,246,240,0.75); line-height:1.55; font-weight:300;}
+  @media(max-width:980px){
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media(max-width:560px){
+    .services-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- gallery ---------- */
+  .gallery-grid{
+    columns:4 260px; column-gap:14px;
+  }
+  .gallery-grid figure{
+    break-inside:avoid; margin:0 0 14px; position:relative; overflow:hidden; cursor:pointer;
+    border:1px solid var(--line);
+  }
+  .gallery-grid img{width:100%; display:block; transition:transform 0.6s cubic-bezier(.2,.8,.2,1);}
+  .gallery-grid figure:hover img{transform:scale(1.06);}
+  .gallery-grid figcaption{
+    position:absolute; left:0; right:0; bottom:0; padding:16px 14px 12px;
+    background:linear-gradient(0deg, rgba(12,10,13,0.85), transparent);
+    color:var(--cream); font-size:12px; letter-spacing:0.06em; text-transform:uppercase;
+    opacity:0; transform:translateY(8px); transition:opacity 0.3s, transform 0.3s;
+  }
+  .gallery-grid figure:hover figcaption{opacity:1; transform:translateY(0);}
+  .lightbox{
+    position:fixed; inset:0; background:rgba(12,10,13,0.96); z-index:200;
+    display:none; align-items:center; justify-content:center; padding:40px;
+  }
+  .lightbox.open{display:flex;}
+  .lightbox img{max-height:88vh; max-width:88vw; border:1px solid var(--gold-soft);}
+  .lightbox .close{
+    position:absolute; top:26px; right:32px; color:var(--cream); font-size:32px; cursor:pointer; font-family:'Jost';
+    background:none; border:none;
+  }
+  .lightbox .arrow{
+    position:absolute; top:50%; transform:translateY(-50%); background:none; border:none;
+    color:var(--cream); font-size:34px; cursor:pointer; padding:10px;
+  }
+  .lightbox .prev{left:14px;} .lightbox .next{right:14px;}
+
+  /* ---------- courses ---------- */
+  .courses{
+    display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:stretch;
+  }
+  .course-card{
+    background:var(--charcoal); border:1px solid var(--line); padding:40px;
+    display:flex; flex-direction:column; gap:16px; position:relative;
+  }
+  .course-card .badge{
+    align-self:flex-start; background:var(--pink); color:#fff; font-size:11px;
+    letter-spacing:0.1em; text-transform:uppercase; padding:6px 14px;
+  }
+  .course-card h3{font-size:40px; color:var(--gold-soft);}
+  .course-card .duration{font-size:15px; color:rgba(250,246,240,0.7);}
+  .course-card ul{list-style:none; margin-top:8px; display:flex; flex-direction:column; gap:8px;}
+  .course-card li{font-size:14px; color:rgba(250,246,240,0.75); padding-left:18px; position:relative;}
+  .course-card li::before{content:'—'; position:absolute; left:0; color:var(--gold);}
+  .course-card .timing{margin-top:auto; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--gold-soft); letter-spacing:0.04em;}
+  @media(max-width:860px){.courses{grid-template-columns:1fr;}}
+
+  /* ---------- booking ---------- */
+  .booking-wrap{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:0;
+    border:1px solid var(--line);
+  }
+  .booking-info{
+    background:var(--charcoal-2); padding:56px 44px; color:var(--cream);
+    display:flex; flex-direction:column; justify-content:center; gap:22px;
+  }
+  .booking-info h3{font-size:34px; color:var(--gold-soft);}
+  .booking-info p{font-size:15px; color:rgba(250,246,240,0.72); line-height:1.7;}
+  .booking-info .wa-num{
+    display:flex; align-items:center; gap:12px; font-size:19px; color:var(--cream);
+    font-family:'Cormorant Garamond',serif; font-weight:600;
+  }
+  .booking-form{
+    background:var(--cream); padding:56px 44px; display:flex; flex-direction:column; gap:18px;
+  }
+  .field{display:flex; flex-direction:column; gap:7px;}
+  .field label{font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#8a767c;}
+  .field input, .field select, .field textarea{
+    border:none; border-bottom:1px solid #d8cabf; background:transparent;
+    padding:10px 2px; font-family:'Jost',sans-serif; font-size:15px; color:var(--ink);
+    outline:none; transition:border-color 0.25s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--pink);}
+  .field-row{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .submit-wa{
+    margin-top:10px;
+    display:inline-flex; align-items:center; justify-content:center; gap:12px;
+    background:linear-gradient(120deg,var(--pink),var(--pink-bright));
+    color:#fff; padding:22px 32px; font-size:15.5px; letter-spacing:0.06em; text-transform:uppercase;
+    border:none; cursor:pointer; font-family:'Jost',sans-serif; font-weight:500;
+    box-shadow:0 10px 26px -8px rgba(227,17,127,0.7);
+  }
+  .submit-wa svg{width:20px;height:20px;}
+  @media(max-width:900px){.booking-wrap{grid-template-columns:1fr;} .field-row{grid-template-columns:1fr;}}
+
+  /* ---------- trust / reviews ---------- */
+  .trust-bar{
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:30px;
+    padding:32px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .trust-item{display:flex; align-items:center; gap:14px;}
+  .trust-item .icon{width:30px; height:30px; color:var(--pink); flex-shrink:0;}
+  .trust-item .t1{font-family:'Cormorant Garamond',serif; font-size:20px; font-weight:600;}
+  .trust-item .t2{font-size:12px; color:#7d6a70; letter-spacing:0.03em;}
+  .stars{color:var(--gold); letter-spacing:2px; font-size:16px;}
+
+  /* ---------- location ---------- */
+  .location-grid{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+  .reviews-col{background:var(--charcoal); padding:52px 44px; display:flex; flex-direction:column; gap:22px; justify-content:center;}
+  .reviews-col .stars-big{color:var(--gold); font-size:18px; letter-spacing:3px;}
+  .reviews-col .rating-line{font-size:13px; color:rgba(250,246,240,0.6); margin-top:-14px;}
+  .review-card{border-left:2px solid var(--gold-soft); padding-left:18px;}
+  .review-card .stars{color:var(--gold); font-size:13px; letter-spacing:2px; margin-bottom:6px; display:block;}
+  .review-card p{color:rgba(250,246,240,0.82); line-height:1.55; font-style:italic; font-family:'Cormorant Garamond',serif; font-size:16px;}
+  .review-card .reviewer{font-size:12px; color:var(--gold-soft); margin-top:8px; letter-spacing:0.04em; text-transform:uppercase; font-family:'Jost',sans-serif; font-style:normal;}
+  .reviews-note{font-size:11px; color:rgba(250,246,240,0.4); margin-top:6px; line-height:1.5;}
+  @media(max-width:900px){.location-grid{grid-template-columns:1fr;}}
+  .location-info{padding:52px 44px; display:flex; flex-direction:column; gap:26px; background:var(--cream);}
+  .loc-row{display:flex; gap:16px; align-items:flex-start;}
+  .loc-row .icon{width:22px; height:22px; color:var(--pink); flex-shrink:0; margin-top:3px;}
+  .loc-row h4{font-size:14px; text-transform:uppercase; letter-spacing:0.08em; font-family:'Jost'; font-weight:500; color:var(--ink);}
+  .loc-row p, .loc-row a{font-size:14.5px; color:#6b5c61; line-height:1.6;}
+  .loc-row a.link{color:var(--pink); text-decoration:underline; text-underline-offset:3px;}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--black); color:rgba(250,246,240,0.6); padding:54px 0 30px;}
+  .footer-top{display:flex; justify-content:space-between; flex-wrap:wrap; gap:34px; padding-bottom:36px; border-bottom:1px solid var(--line);}
+  .footer-brand{display:flex; align-items:center; gap:12px;}
+  .footer-brand img{width:44px; height:44px; border-radius:50%; border:1.5px solid var(--gold);}
+  .footer-brand .name{font-family:'Cormorant Garamond',serif; color:var(--cream); font-size:22px; font-weight:600;}
+  .footer-links{display:flex; gap:44px; flex-wrap:wrap;}
+  .footer-col h5{font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-soft); margin-bottom:14px;}
+  .footer-col a, .footer-col p{display:block; font-size:13.5px; margin-bottom:9px; color:rgba(250,246,240,0.65);}
+  .footer-bottom{padding-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:12px;}
+  .footer-social{display:inline-flex; align-items:center; gap:8px;}
+
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;}
+  .reveal.show{opacity:1; transform:translateY(0);}
+
+  ::selection{background:var(--pink); color:#fff;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="brand">
+      <img src="images/Plush_Logo.jpg" alt="Plush Beauty logo">
+      <div class="brand-text">
+        <span class="name">Plush Beauty</span>
+        <span class="tag">Professional Makeup Studio &amp; Parlour</span>
+      </div>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#courses">Courses</a>
+      <a href="#book">Book</a>
+      <a href="#location">Visit</a>
+    </nav>
+    <a class="cta-wa" href="https://wa.me/917795053993" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.607 1.907 6.47L4 29l7.72-1.876A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.95 0-3.766-.55-5.312-1.5l-.38-.226-4.586 1.114 1.146-4.47-.248-.398A9.71 9.71 0 0 1 5.25 15c0-5.937 4.813-10.75 10.75-10.75S26.75 9.064 26.75 15 21.938 24.75 16 24.75zm5.94-8.06c-.326-.163-1.93-.953-2.23-1.062-.3-.11-.518-.163-.735.163-.217.326-.845 1.062-1.036 1.28-.19.217-.38.244-.706.081-.326-.163-1.376-.507-2.62-1.615-.968-.863-1.622-1.929-1.812-2.255-.19-.326-.02-.502.143-.664.146-.146.326-.38.489-.57.163-.19.217-.326.326-.543.109-.217.054-.407-.027-.57-.081-.163-.735-1.77-1.007-2.424-.265-.638-.534-.552-.735-.562l-.626-.011c-.217 0-.57.081-.868.407-.298.326-1.137 1.11-1.137 2.707 0 1.596 1.164 3.138 1.327 3.355.163.217 2.29 3.497 5.548 4.905.776.334 1.38.534 1.852.684.778.247 1.486.212 2.046.129.624-.093 1.93-.788 2.202-1.55.272-.76.272-1.412.19-1.55-.08-.137-.298-.217-.624-.38z"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#courses">Courses</a>
+  <a href="#book">Book</a>
+  <a href="#location">Visit</a>
+  <a href="https://wa.me/917795053993" target="_blank" rel="noopener" style="color:var(--pink-bright)">Chat on WhatsApp →</a>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">Kadri · Mangaluru</span>
+    <h1>Where every occasion, <em>and every ordinary day,</em> gets the plush treatment.</h1>
+    <p class="lead">Hair, skin, nails, bridal glam and beautician training — all under one roof at Kadri Temple Road. Fully air-conditioned, 164 five-star reviews strong.</p>
+    <div class="hero-ctas">
+      <a class="btn-primary" href="#book">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.607 1.907 6.47L4 29l7.72-1.876A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.95 0-3.766-.55-5.312-1.5l-.38-.226-4.586 1.114 1.146-4.47-.248-.398A9.71 9.71 0 0 1 5.25 15c0-5.937 4.813-10.75 10.75-10.75S26.75 9.064 26.75 15 21.938 24.75 16 24.75zm5.94-8.06c-.326-.163-1.93-.953-2.23-1.062-.3-.11-.518-.163-.735.163-.217.326-.845 1.062-1.036 1.28-.19.217-.38.244-.706.081-.326-.163-1.376-.507-2.62-1.615-.968-.863-1.622-1.929-1.812-2.255-.19-.326-.02-.502.143-.664.146-.146.326-.38.489-.57.163-.19.217-.326.326-.543.109-.217.054-.407-.027-.57-.081-.163-.735-1.77-1.007-2.424-.265-.638-.534-.552-.735-.562l-.626-.011c-.217 0-.57.081-.868.407-.298.326-1.137 1.11-1.137 2.707 0 1.596 1.164 3.138 1.327 3.355.163.217 2.29 3.497 5.548 4.905.776.334 1.38.534 1.852.684.778.247 1.486.212 2.046.129.624-.093 1.93-.788 2.202-1.55.272-.76.272-1.412.19-1.55-.08-.137-.298-.217-.624-.38z"/></svg>
+        Book an appointment
+      </a>
+      <a class="btn-primary" href="https://wa.me/917795053993" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.607 1.907 6.47L4 29l7.72-1.876A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.95 0-3.766-.55-5.312-1.5l-.38-.226-4.586 1.114 1.146-4.47-.248-.398A9.71 9.71 0 0 1 5.25 15c0-5.937 4.813-10.75 10.75-10.75S26.75 9.064 26.75 15 21.938 24.75 16 24.75zm5.94-8.06c-.326-.163-1.93-.953-2.23-1.062-.3-.11-.518-.163-.735.163-.217.326-.845 1.062-1.036 1.28-.19.217-.38.244-.706.081-.326-.163-1.376-.507-2.62-1.615-.968-.863-1.622-1.929-1.812-2.255-.19-.326-.02-.502.143-.664.146-.146.326-.38.489-.57.163-.19.217-.326.326-.543.109-.217.054-.407-.027-.57-.081-.163-.735-1.77-1.007-2.424-.265-.638-.534-.552-.735-.562l-.626-.011c-.217 0-.57.081-.868.407-.298.326-1.137 1.11-1.137 2.707 0 1.596 1.164 3.138 1.327 3.355.163.217 2.29 3.497 5.548 4.905.776.334 1.38.534 1.852.684.778.247 1.486.212 2.046.129.624-.093 1.93-.788 2.202-1.55.272-.76.272-1.412.19-1.55-.08-.137-.298-.217-.624-.38z"/></svg>
+      WhatsApp
+    </a>
+      <a class="btn-secondary" href="#gallery">View our work</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num">164</div><div class="lbl">5-star reviews</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl">Service categories</div></div>
+      <div class="stat"><div class="num">A/C</div><div class="lbl">Comfort salon</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Five studios, one address.</h2>
+      <p>From a wash-and-blowdry to full bridal glam, Plush Beauty is built to be your one stop — every service delivered by trained hands, in an air-conditioned space with restrooms on site.</p>
+    </div>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-card" style="background-image:url('images/haircare.jpg');">
+      <span class="num">01</span>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 20c0-4 2-6 2-10a6 6 0 0112 0c0 4 2 6 2 10"/><path d="M8 20c0-3 1.5-5 1.5-8"/><path d="M16 20c0-3-1.5-5-1.5-8"/></svg>
+      <h3>Hair Care</h3>
+      <p>Cuts, styling, smoothening, colour and treatments tailored to your hair's texture.</p>
+    </div>
+    <div class="service-card" style="background-image:url('images/skincare.jpg');">
+      <span class="num">02</span>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M8 13c1 2 7 2 8 0"/></svg>
+      <h3>Skin Care</h3>
+      <p>Facials, cleanups and body treatments that leave skin genuinely rested.</p>
+    </div>
+    <div class="service-card" style="background-image:url('images/nailcare.jpg');">
+      <span class="num">03</span>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3c1 3 1 5 0 7-1-2-1-4 0-7z"/><path d="M6 21c0-5 2-9 6-9s6 4 6 9"/></svg>
+      <h3>Nail Care</h3>
+      <p>Manicures, pedicures and nail art finished with precision.</p>
+    </div>
+    <div class="service-card" style="background-image:url('images/makeup.jpg');">
+      <span class="num">04</span>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2l2.4 5.6L20 9l-4.6 3.6L16.8 19 12 15.8 7.2 19l1.4-6.4L4 9l5.6-1.4z"/></svg>
+      <h3>Bridal &amp; Party Makeup</h3>
+      <p>From engagement day to the mandap — full bridal looks and party glam.</p>
+    </div>
+    <div class="service-card" style="background-image:url('images/courses.jpg'); background-position:center 25%;">
+      <span class="num">05</span>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 6l9-3 9 3-9 3-9-3z"/><path d="M6 8v6c0 1.5 3 3 6 3s6-1.5 6-3V8"/></svg>
+      <h3>Beauty Courses</h3>
+      <p>Certified beautician training, 3-month and 6-month tracks, basic to advance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Recent work</span>
+      <h2>Straight from our chairs.</h2>
+      <p>A look inside the studio and a few finished styles — bridal braids, blowouts and glam, shot right here at Kadri Temple Road.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <figure onclick="openLightbox(0)"><img src="images/1000475220.jpg" alt="Bridal hair braid decorated with red and white flowers" loading="lazy"><figcaption>Bridal floral braid</figcaption></figure>
+      <figure onclick="openLightbox(1)"><img src="images/1000475221.jpg" alt="Plush Beauty storefront signage at Kadri" loading="lazy"><figcaption>Our storefront, Kadri</figcaption></figure>
+      <figure onclick="openLightbox(2)"><img src="images/bridal.jpg" alt="Bridal hair braid decorated with red and white flowers" loading="lazy"><figcaption>Bridal floral braid</figcaption></figure>
+      <figure onclick="openLightbox(3)"><img src="images/1000475217.jpg" alt="Salon interior with pink styling station" loading="lazy"><figcaption>Special occasion</figcaption></figure>
+      <figure onclick="openLightbox(4)"><img src="images/1000475223.jpg" alt="Client glammed up in pink bridal saree" loading="lazy"><figcaption>Party-ready glam</figcaption></figure>
+      <figure onclick="openLightbox(5)"><img src="images/1000475219.jpg" alt="Straight hair styling with highlights" loading="lazy"><figcaption>Styling station</figcaption></figure>
+      <figure onclick="openLightbox(6)"><img src="images/1000475224.jpg" alt="Curled hair with white flower gajra" loading="lazy"><figcaption>Curls &amp; gajra</figcaption></figure>
+      <figure onclick="openLightbox(7)"><img src="images/1000475218.jpg" alt="Bridal hair braid with jasmine garland" loading="lazy"><figcaption>Styling station</figcaption></figure>
+      <figure onclick="openLightbox(8)"><img src="images/1000475222.jpg" alt="Salon interior second styling station" loading="lazy"><figcaption>Jasmine braid</figcaption></figure>
+      <figure onclick="openLightbox(9)"><img src="images/c1.jpg" alt="Certification complete" loading="lazy"><figcaption>Course Completion</figcaption></figure>
+      <figure onclick="openLightbox(10)"><img src="images/c2.jpg" alt="Certification complete" loading="lazy"><figcaption>Course Completion</figcaption></figure>
+      <figure onclick="openLightbox(11)"><img src="images/c3.jpg" alt="Certification complete" loading="lazy"><figcaption>Course Completion</figcaption></figure>
+      <figure onclick="openLightbox(12)"><img src="images/group1.jpg" alt="Certification complete" loading="lazy"><figcaption>Course Completion</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="close" onclick="closeLightbox()">&times;</button>
+  <button class="arrow prev" onclick="navLightbox(-1)">&#8249;</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="arrow next" onclick="navLightbox(1)">&#8250;</button>
+</div>
+
+<!-- COURSES -->
+<section id="courses" class="dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Train with us</span>
+      <h2>Certified beautician courses.</h2>
+      <p>Basic to advance, taught inside a working studio — so you're practising on real techniques, not just theory.</p>
+    </div>
+    <div class="courses reveal">
+      <div class="course-card">
+        <span class="badge">Fast track</span>
+        <h3>3 Months</h3>
+        <div class="duration">Basic to Advance Beautician Course</div>
+        <ul>
+          <li>Hair styling &amp; basic cutting</li>
+          <li>Facials &amp; skin fundamentals</li>
+          <li>Manicure &amp; pedicure basics</li>
+          <li>Everyday &amp; party makeup</li>
+        </ul>
+        <div class="timing">Timings: 10:30 AM – 1:30 PM</div>
+      </div>
+      <div class="course-card">
+        <span class="badge">Complete</span>
+        <h3>6 Months</h3>
+        <div class="duration">Basic to Advance Beautician Course</div>
+        <ul>
+          <li>Everything in the 3-month track</li>
+          <li>Advanced hair colour &amp; treatments</li>
+          <li>Bridal &amp; HD makeup techniques</li>
+          <li>Hands-on client practice</li>
+        </ul>
+        <div class="timing">Timings: 10:30 AM – 5:00 PM</div>
+      </div>
+    </div>
+    <p style="margin-top:28px; font-size:14px; color:rgba(250,246,240,0.65);">For registration and enquiry, call 76195 84840 or 77950 53993 — or message us directly on WhatsApp below.</p>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book" style="padding:0;">
+  <div class="booking-wrap">
+    <div class="booking-info">
+      <span class="eyebrow">Book in seconds</span>
+      <h3>Fill it in, we'll get it on WhatsApp.</h3>
+      <p>Choose your service and preferred time — tapping "Send on WhatsApp" opens a chat pre-filled with your details, straight to our front desk. No account, no app to download.</p>
+      <div class="wa-num">
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="currentColor" style="color:var(--pink-bright)"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.607 1.907 6.47L4 29l7.72-1.876A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.95 0-3.766-.55-5.312-1.5l-.38-.226-4.586 1.114 1.146-4.47-.248-.398A9.71 9.71 0 0 1 5.25 15c0-5.937 4.813-10.75 10.75-10.75S26.75 9.064 26.75 15 21.938 24.75 16 24.75z"/></svg>
+        +91 77950 53993
+      </div>
+      <p style="font-size:13px; color:rgba(250,246,240,0.5);">Prefer to call? 76195 84840 / 77950 53993</p>
+    </div>
+    <form class="booking-form" id="bookingForm">
+      <div class="field">
+        <label for="bname">Your name</label>
+        <input type="text" id="bname" required placeholder="e.g. Divya Shetty">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="bphone">Phone number</label>
+          <input type="tel" id="bphone" required placeholder="98xxxxxxxx">
+        </div>
+        <div class="field">
+          <label for="bservice">Service</label>
+          <select id="bservice" required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Hair Care</option>
+            <option>Skin & Body Care</option>
+            <option>Nail Care</option>
+            <option>Bridal / Party Makeup</option>
+            <option>Beauty Course Enquiry</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="bdate">Preferred date</label>
+          <input type="date" id="bdate" required>
+        </div>
+        <div class="field">
+          <label for="btime">Preferred time</label>
+          <input type="time" id="btime" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="bnotes">Anything we should know? (optional)</label>
+        <textarea id="bnotes" rows="2" placeholder="e.g. bridal trial, allergies, occasion"></textarea>
+      </div>
+      <button type="submit" class="submit-wa">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.607 1.907 6.47L4 29l7.72-1.876A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.95 0-3.766-.55-5.312-1.5l-.38-.226-4.586 1.114 1.146-4.47-.248-.398A9.71 9.71 0 0 1 5.25 15c0-5.937 4.813-10.75 10.75-10.75S26.75 9.064 26.75 15 21.938 24.75 16 24.75z"/></svg>
+        Send on WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="wrap">
+  <div class="trust-bar reveal">
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2l2.6 6.2L21 9l-5 4.4L17.2 20 12 16.6 6.8 20 8 13.4 3 9l6.4-.8z"/></svg>
+      <div>
+        <div class="stars">★★★★★</div>
+        <div class="t2">164 clients rated us 5 stars</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+      <div><div class="t1">Air-Conditioned</div><div class="t2">Comfortable, all-season studio</div></div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg>
+      <div><div class="t1">Restrooms Available</div><div class="t2">On-site facilities</div></div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h4M15 12h4M5 17h14"/></svg>
+      <div><div class="t1">@plushbeautykadri</div><div class="t2">Follow us on Instagram</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Find us</span>
+      <h2>Kadri Temple Road, Mallikatte.</h2>
+    </div>
+  </div>
+  <div class="location-grid reveal">
+    <div class="location-info">
+      <div class="loc-row">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <div>
+          <h4>Address</h4>
+          <p>Plush Beauty Parlour, Kadri Temple Rd, Mallikatte, Kadri, Mangaluru, Karnataka 575003</p>
+          <a class="link" href="https://maps.app.goo.gl/QiP6Wh3p9ZUv6gkt5" target="_blank" rel="noopener">Open in Google Maps →</a>
+        </div>
+      </div>
+      <div class="loc-row">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8 9.9a16 16 0 006 6l1.4-1.4a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.8 2.2z"/></svg>
+        <div>
+          <h4>Call / WhatsApp</h4>
+          <p>76195 84840 &nbsp;|&nbsp; 77950 53993</p>
+        </div>
+      </div>
+      <div class="loc-row">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div>
+          <h4>Hours</h4>
+          <p>Open daily, 9:00 AM – 8:00 PM.</p>
+        </div>
+      </div>
+      <div class="loc-row">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h4M15 12h4M5 17h14"/></svg>
+        <div>
+          <h4>Instagram</h4>
+          <a class="link" href="https://www.instagram.com/plushbeautykadri" target="_blank" rel="noopener">@plushbeautykadri →</a>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-col">
+      <span class="stars-big">★★★★★</span>
+      <div class="rating-line">164 five-star reviews</div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Beyond impressed with my nail art! The attention to detail, precision, and neat finishing are incredible — the design came out better than imagined. The salon maintains excellent hygiene and uses top-quality products. My nails look elegant and perfectly shaped, and I've already received so many compliments. Highly recommend for a premium, professional experience!"</p>
+        <div class="reviewer">— Dimple Salian</div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"My cousins and I visited Plush Beauty recently for makeup, saree draping and hairstyle. We loved the results. Their work is professional and everything turned out perfect. They didn't disappoint — thank you. We'd love to visit again and would recommend this place to anyone looking for a perfect makeover."</p>
+        <div class="reviewer">— Akansha Shetty</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/Plush_Logo.jpg" alt="Plush Beauty logo">
+        <div>
+          <div class="name">Plush Beauty Parlour</div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold-soft);">Kadri, Mangaluru</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Studio</h5>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#courses">Courses</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="https://wa.me/917795053993" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/plushbeautykadri" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://maps.app.goo.gl/QiP6Wh3p9ZUv6gkt5" target="_blank" rel="noopener">Directions</a>
+        </div>
+        <div class="footer-col">
+          <h5>Reach us</h5>
+          <p>76195 84840</p>
+          <p>77950 53993</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Plush Beauty Parlour. All rights reserved.</span>
+      <span>Kadri Temple Rd, Mallikatte, Mangaluru 575003</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // burger menu
+  const burger = document.getElementById('burgerBtn');
+  const panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', () => panel.classList.toggle('open'));
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => panel.classList.remove('open')));
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // gallery lightbox
+  const galleryImgs = Array.from(document.querySelectorAll('.gallery-grid img')).map(img => ({src: img.src, alt: img.alt}));
+  let currentIdx = 0;
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  function openLightbox(i){
+    currentIdx = i;
+    lightboxImg.src = galleryImgs[i].src;
+    lightboxImg.alt = galleryImgs[i].alt;
+    lightbox.classList.add('open');
+  }
+  function closeLightbox(){ lightbox.classList.remove('open'); }
+  function navLightbox(dir){
+    currentIdx = (currentIdx + dir + galleryImgs.length) % galleryImgs.length;
+    lightboxImg.src = galleryImgs[currentIdx].src;
+    lightboxImg.alt = galleryImgs[currentIdx].alt;
+  }
+  lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if(!lightbox.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLightbox();
+    if(e.key === 'ArrowLeft') navLightbox(-1);
+    if(e.key === 'ArrowRight') navLightbox(1);
+  });
+
+  // booking form -> WhatsApp
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('bname').value.trim();
+    const phone = document.getElementById('bphone').value.trim();
+    const service = document.getElementById('bservice').value;
+    const date = document.getElementById('bdate').value;
+    const time = document.getElementById('btime').value;
+    const notes = document.getElementById('bnotes').value.trim();
+
+    let msg = `Hi Plush Beauty! I'd like to book an appointment.%0A`;
+    msg += `Name: ${name}%0A`;
+    msg += `Phone: ${phone}%0A`;
+    msg += `Service: ${service}%0A`;
+    msg += `Preferred date: ${date}%0A`;
+    msg += `Preferred time: ${time}%0A`;
+    if(notes) msg += `Notes: ${notes}%0A`;
+
+    window.open(`https://wa.me/917795053993?text=${msg}`, '_blank');
+  });
+</script>
+
+</body>
+</html>
